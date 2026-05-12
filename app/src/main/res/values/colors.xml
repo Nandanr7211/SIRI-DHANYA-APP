@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="leaf_green">#2E7D32</color>
+    <color name="millet_gold">#C9A227</color>
+    <color name="earth_brown">#8D6E63</color>
+    <color name="warm_beige">#FFF8E1</color>
+
+    <!-- Material 3 Semantic Palette -->
+    <color name="md_theme_primary">#2E7D32</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#C8E6C9</color>
+    <color name="md_theme_onPrimaryContainer">#002104</color>
+
+    <color name="md_theme_secondary">#C9A227</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#F9E296</color>
+
+    <color name="md_theme_tertiary">#8D6E63</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+
+    <color name="md_theme_background">#FCFDF6</color>
+    <color name="md_theme_onBackground">#1A1C19</color>
+
+    <color name="md_theme_surface">#FCFDF6</color>
+    <color name="md_theme_onSurface">#1A1C19</color>
+    <color name="md_theme_surfaceVariant">#E0E4D6</color>
+    <color name="md_theme_onSurfaceVariant">#43483F</color>
+
+    <!-- Support Colors -->
+    <color name="success_green">#43A047</color>
+    <color name="error_red">#E53935</color>
+    <color name="soil_gray">#5D4037</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,28 @@
+{
+  "mandi_prices": [
+    {
+      "milletName": "Ragi",
+      "city": "Bangalore",
+      "price": 3200.0,
+      "trend": "up",
+      "lastUpdated": 1731513600000
+    },
+    {
+      "milletName": "Navane",
+      "city": "Mysore",
+      "price": 4500.0,
+      "trend": "stable",
+      "lastUpdated": 1731513600000
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Ragi Mudde",
+      "description": "Healthy steamed finger millet balls.",
+      "ingredients": ["Ragi flour", "Water", "Salt"],
+      "steps": ["Boil water", "Add flour", "Mix well", "Form balls"],
+      "imageUrl": "https://example.com/ragi_mudde.jpg",
+      "nutritionInfo": "High in calcium and fiber"
+    }
+  ]
+}

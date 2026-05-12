@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.siridhanyahub.presentation.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_signupFragment"
+            app:destination="@id/signupFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="com.siridhanyahub.presentation.auth.SignupFragment"
+        android:label="Sign Up"
+        tools:layout="@layout/fragment_signup" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.siridhanyahub.presentation.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/marketFragment"
+        android:name="com.siridhanyahub.presentation.mandi.MandiFragment"
+        android:label="Market Marketplace"
+        tools:layout="@layout/fragment_mandi" />
+
+    <fragment
+        android:id="@+id/recipesFragment"
+        android:name="com.siridhanyahub.presentation.home.HomeFragment"
+        android:label="Recipe Lab"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/aiFragment"
+        android:name="com.siridhanyahub.presentation.ai.ChatFragment"
+        android:label="Siri-AI Assistant"
+        tools:layout="@layout/fragment_chat" />
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.siridhanyahub.presentation.favorites.FavoritesFragment"
+        android:label="Favorites"
+        tools:layout="@layout/fragment_favorites" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.siridhanyahub.presentation.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>
